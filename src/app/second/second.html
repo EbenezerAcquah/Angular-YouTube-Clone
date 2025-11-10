@@ -1,0 +1,17 @@
+<div class="youtube-card">
+    <div class="image">
+        <img [src]="video.img" alt="Video thumbnail">
+    </div>
+
+    <div class="meta">
+        <div class="logo">
+            <img [src]="video.img" alt="Channel logo">
+        </div>
+
+        <div class="info">
+            <h3>{{video.title}}</h3>
+            <p>Uploaded by {{video.channel}}</p>
+            <span>{{video.views}}</span> <span>{{video.date}}</span>
+        </div>
+    </div>
+</div>
